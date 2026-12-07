@@ -47,4 +47,4 @@ Generative artificial intelligence supported my learning by helping me understan
 
 ## Link to the Project Notebooks
 
-[Access My AI for Business Projects on Google Drive]([INSERT_YOUR_GOOGLE_DRIVE_PUBLIC_LINK_HERE](https://drive.google.com/drive/folders/1gwhS-PJZ2cNgX8lKQhyuDb6PX5p54Wxu?usp=sharin)<br>
+[Access My AI for Business Projects on Google Drive]](https://drive.google.com/drive/folders/1gwhS-PJZ2cNgX8lKQhyuDb6PX5p54Wxu?usp=sharin)<br>
